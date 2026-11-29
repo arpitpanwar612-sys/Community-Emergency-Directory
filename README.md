@@ -3,7 +3,7 @@
 > **Course:** CSE326 – Internet & Web Programming  
 > **Academic Year:** 2026  
 > **Project Type:** Frontend Web Application (Client-Side)  
-> **🌐 Live GitHub Pages:** https://arpitpanwar612-sys.github.io/Community-Emergency-Directory/ 
+> **🌐 Live GitHub Pages:** https://arpitpanwar612-sys.github.io/Community-Emergency-Directory/                                                 
 > **⚡ Live Vercel Demo:** [https://community-emergency-directory.vercel.app](https://community-emergency-directory.vercel.app)  
 > **🔐 Admin Security PIN:** `0326`
 
